@@ -4,16 +4,16 @@
     "url": "https://jenkins.i-buildings.de/login",
     "icon": "https://icons.duckduckgo.com/ip3/jenkins.i-buildings.de.ico",
     "slug": "jenkins-i-buildings",
-    "status": "down",
+    "status": "up",
     "uptime": "98.72%",
-    "uptimeDay": "99.29%",
-    "uptimeWeek": "91.62%",
+    "uptimeDay": "99.25%",
+    "uptimeWeek": "91.72%",
     "uptimeMonth": "96.14%",
     "uptimeYear": "98.93%",
     "time": 723,
-    "timeDay": 2185,
-    "timeWeek": 1603,
-    "timeMonth": 831,
+    "timeDay": 1920,
+    "timeWeek": 1535,
+    "timeMonth": 842,
     "timeYear": 738,
     "dailyMinutesDown": {
       "2025-12-29": 15,
@@ -58,7 +58,7 @@
       "2026-10-16": 499,
       "2026-12-02": 926,
       "2026-12-01": 753,
-      "2026-12-09": 10
+      "2026-12-09": 11
     }
   },
   {
@@ -71,7 +71,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "57.36%",
+    "uptimeYear": "57.35%",
     "time": 940,
     "timeDay": 0,
     "timeWeek": 0,
@@ -84,7 +84,7 @@
       "2026-05-26": 96,
       "2026-06-06": 20,
       "2026-06-09": 20,
-      "2026-12-09": 92,
+      "2026-12-09": 103,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -291,7 +291,7 @@
     "timeYear": 1807,
     "dailyMinutesDown": {
       "2025-12-10": 123,
-      "2026-12-09": 92,
+      "2026-12-09": 103,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -637,7 +637,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 92,
+      "2026-12-09": 103,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -1021,7 +1021,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 92,
+      "2026-12-09": 103,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
