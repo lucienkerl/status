@@ -4,17 +4,17 @@
     "url": "https://jenkins.i-buildings.de/login",
     "icon": "https://icons.duckduckgo.com/ip3/jenkins.i-buildings.de.ico",
     "slug": "jenkins-i-buildings",
-    "status": "up",
+    "status": "down",
     "uptime": "98.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "83.34%",
-    "uptimeMonth": "96.17%",
+    "uptimeDay": "99.29%",
+    "uptimeWeek": "91.45%",
+    "uptimeMonth": "96.14%",
     "uptimeYear": "98.93%",
-    "time": 718,
-    "timeDay": 0,
-    "timeWeek": 776,
-    "timeMonth": 637,
-    "timeYear": 730,
+    "time": 717,
+    "timeDay": 143,
+    "timeWeek": 802,
+    "timeMonth": 615,
+    "timeYear": 731,
     "dailyMinutesDown": {
       "2025-12-29": 15,
       "2025-12-30": 20,
@@ -57,7 +57,8 @@
       "2026-09-08": 42,
       "2026-10-16": 499,
       "2026-12-02": 926,
-      "2026-12-01": 753
+      "2026-12-01": 753,
+      "2026-12-09": 10
     }
   },
   {
@@ -66,16 +67,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/synology.kerl.io.ico",
     "slug": "synology",
     "status": "down",
-    "uptime": "91.06%",
+    "uptime": "91.00%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "57.71%",
+    "uptimeYear": "57.36%",
     "time": 940,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 913,
+    "timeYear": 915,
     "dailyMinutesDown": {
       "2025-12-10": 60,
       "2026-02-18": 215,
@@ -83,7 +84,9 @@
       "2026-05-26": 96,
       "2026-06-06": 20,
       "2026-06-09": 20,
-      "2026-12-07": 1120,
+      "2026-12-09": 74,
+      "2026-12-08": 1440,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -255,7 +258,7 @@
     "timeDay": 0,
     "timeWeek": 655,
     "timeMonth": 590,
-    "timeYear": 1129,
+    "timeYear": 1133,
     "dailyMinutesDown": {
       "2025-12-10": 58,
       "2026-02-18": 214,
@@ -276,7 +279,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/nextcloud.kerl.io.ico",
     "slug": "nextcloud",
     "status": "down",
-    "uptime": "69.06%",
+    "uptime": "69.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -285,12 +288,12 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1799,
+    "timeYear": 1807,
     "dailyMinutesDown": {
       "2025-12-10": 123,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440,
-      "2026-12-07": 1120,
+      "2026-12-09": 74,
+      "2026-12-08": 1440,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -599,23 +602,22 @@
     "slug": "loxone",
     "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "99.25%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
     "time": 537,
-    "timeDay": 842,
+    "timeDay": 0,
     "timeWeek": 770,
     "timeMonth": 692,
-    "timeYear": 538,
+    "timeYear": 540,
     "dailyMinutesDown": {
       "2025-12-10": 56,
       "2026-02-18": 213,
       "2026-04-18": 189,
       "2026-05-26": 42,
       "2026-07-06": 49,
-      "2026-09-15": 791,
-      "2026-12-07": 11
+      "2026-09-15": 791
     }
   },
   {
@@ -635,7 +637,9 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 1120,
+      "2026-12-09": 75,
+      "2026-12-08": 1440,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -997,9 +1001,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-10": 1440
     }
   },
   {
@@ -1008,7 +1010,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "network",
     "status": "down",
-    "uptime": "28.13%",
+    "uptime": "28.11%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1019,7 +1021,9 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 1120,
+      "2026-12-09": 75,
+      "2026-12-08": 1440,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1381,9 +1385,7 @@
       "2025-12-13": 1440,
       "2025-12-12": 1440,
       "2025-12-11": 1440,
-      "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-10": 1440
     }
   }
 ]
