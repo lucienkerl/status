@@ -1,7 +1,7 @@
 url: https://jenkins.i-buildings.de/login
-status: down
-code: 503
-responseTime: 4394
-lastUpdated: 2026-12-14T01:28:21.580Z
+status: up
+code: 200
+responseTime: 417
+lastUpdated: 2026-12-14T01:38:57.310Z
 startTime: 2025-11-11T09:57:12.320Z
 generator: Upptime <https://github.com/upptime/upptime>
