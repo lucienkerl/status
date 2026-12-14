@@ -1,7 +1,7 @@
 url: https://bitwarden.kerl.io
-status: down
-code: 502
-responseTime: 486
-lastUpdated: 2026-12-14T03:03:42.807Z
+status: up
+code: 200
+responseTime: 591
+lastUpdated: 2026-12-14T03:14:38.470Z
 startTime: 2021-02-18T16:46:11.000Z
 generator: Upptime <https://github.com/upptime/upptime>
