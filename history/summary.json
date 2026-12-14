@@ -82,7 +82,7 @@
       "2026-05-26": 96,
       "2026-06-06": 20,
       "2026-06-09": 20,
-      "2026-12-14": 194,
+      "2026-12-14": 205,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -251,17 +251,17 @@
     "url": "https://bitwarden.kerl.io",
     "icon": "https://icons.duckduckgo.com/ip3/bitwarden.kerl.io.ico",
     "slug": "bitwarden",
-    "status": "down",
+    "status": "up",
     "uptime": "99.13%",
-    "uptimeDay": "99.28%",
-    "uptimeWeek": "99.90%",
+    "uptimeDay": "99.24%",
+    "uptimeWeek": "99.89%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.72%",
     "time": 1101,
-    "timeDay": 486,
-    "timeWeek": 435,
-    "timeMonth": 513,
-    "timeYear": 1135,
+    "timeDay": 539,
+    "timeWeek": 461,
+    "timeMonth": 520,
+    "timeYear": 1133,
     "dailyMinutesDown": {
       "2026-02-18": 214,
       "2026-03-22": 25,
@@ -273,7 +273,7 @@
       "2026-06-06": 15,
       "2026-07-06": 54,
       "2026-09-15": 796,
-      "2026-12-14": 10
+      "2026-12-14": 11
     }
   },
   {
@@ -293,7 +293,7 @@
     "timeMonth": 0,
     "timeYear": 1828,
     "dailyMinutesDown": {
-      "2026-12-14": 194,
+      "2026-12-14": 205,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -607,16 +607,16 @@
     "url": "http://loxone.kerl.io",
     "icon": "https://icons.duckduckgo.com/ip3/loxone.kerl.io.ico",
     "slug": "loxone",
-    "status": "down",
+    "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.90%",
+    "uptimeDay": "99.25%",
+    "uptimeWeek": "99.89%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.75%",
     "time": 537,
-    "timeDay": 236,
-    "timeWeek": 653,
-    "timeMonth": 649,
+    "timeDay": 403,
+    "timeWeek": 643,
+    "timeMonth": 645,
     "timeYear": 536,
     "dailyMinutesDown": {
       "2026-02-18": 213,
@@ -624,7 +624,7 @@
       "2026-05-26": 42,
       "2026-07-06": 49,
       "2026-09-15": 791,
-      "2026-12-14": 10
+      "2026-12-14": 11
     }
   },
   {
@@ -644,7 +644,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-14": 194,
+      "2026-12-14": 205,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -1028,7 +1028,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-14": 194,
+      "2026-12-14": 205,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
